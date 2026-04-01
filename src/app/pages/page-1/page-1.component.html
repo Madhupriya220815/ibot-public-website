@@ -1,0 +1,76 @@
+<div class="py-4 md:py-10 lg:py-20 flex flex-col md:grid md:grid-cols-[0.68fr_1fr]">
+
+  <!-- Left Section (Text) -->
+  <div class="w-full px-4 md:px-12 lg:pl-[4.5rem] lg:pr-14 mb-4 md:mb-0 flex flex-col justify-center">
+    <div class="">
+
+      <img ngSrc="assets/images/exl.png" width="65" height="60" alt="" class="ml-1">
+      <h1 class="text-3xl lg:text-[2.7rem] xl:text-5xl font-semibold relative mb-4 mt-3 text-[#004F70]">IBOT<sup
+          class="text-sm absolute ml-1 ">TM</sup></h1>
+    </div>
+
+    <h3 class="md:text-2xl lg:text-[1.7rem] xl:text-3xl text-[#4A545D] font-semibold mb-5">
+      Intelligent Automation. Scale Faster. Transform Everything.
+    </h3>
+    <div class="text-[#4A545D] text-xs mb-4">
+
+      <p >
+        
+        
+        
+        EXL IBOT<sup>TM</sup>, an EXL proprietary next generation hyper automation solution empowers enterprises to automate
+        complex processes, eliminate manual work, and unlock exponential productivity with AI-powered digital workflows.
+      </p>
+      <br>
+      <p>
+        
+        
+        Automation is no longer optional — it’s a strategic advantage. Whether you're looking to reduce costs, improve
+        compliance, or scale operations, EXL IBOT<sup>TM</sup> provides a powerful, secure, and scalable RPA solution.
+        
+      </p>
+    </div>
+
+    <div class="flex gap-4 mt-2">
+
+      <button
+        class="border rounded-3xl border-[#FB4E0B]  text-[0.5rem] md:text-xs xl:text-base text-[#FB4E0B] px-5 h-7 w-fit font-semibold hover:bg-[#FB4E0B] hover:text-[#FFFDFD]">
+        Request A Demo
+      </button>
+      <button
+        class="border rounded-3xl border-[#FB4E0B]  text-[0.5rem] md:text-xs xl:text-base text-[#FB4E0B] px-5 h-7 w-fit font-semibold hover:bg-[#FB4E0B] hover:text-[#FFFDFD]">
+        Start Your Automation Journey
+      </button>
+    </div>
+  </div>
+
+  <!-- Right Section (Tiles) -->
+  <div class="w-full md:w-100 px-4 md:px-0 md:pr-14 xl:pr-20 md:mb-auto md:mt-auto">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-[0.65rem]">
+      <ng-container *ngFor="let tile of tiles">
+
+        <div *ngIf="!tile.hasImage"
+          class=" shadow-md rounded-lg p-4 flex flex-col items-center justify-center h-[10.65rem] hover:shadow-lg transition"
+          [ngClass]="tile.class? tile.class : ''">
+
+
+          <!-- <img *ngIf="tile.hasImage" width="200" height="200" src=" alt=""> -->
+          <div *ngIf="!tile.hasImage" class="text-xl font-semibold text-center leading-6"
+            [ngClass]="tile.class2 ? tile.class2 : ''">{{tile.text}}</div>
+
+        </div>
+        <!-- <div class=" h-48 "> -->
+        <ng-container *ngIf="tile.hasImage">
+          <img [ngSrc]="tile.src" alt="" width="400" height="800" class="object-cover rounded-lg shadow-md h-[10.65rem]" [ngClass]="tile.class">
+        </ng-container>
+        <!-- <img [src]="tile.src" alt="" width="200" height="200"> -->
+        <!-- <img [ngSrc]="tile.src" alt="" width="400" height="800" class="object-cover h-[100%]">
+        </div> -->
+      </ng-container>
+
+      <!-- </div> -->
+
+    </div>
+
+  </div>

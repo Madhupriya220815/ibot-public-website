@@ -1,0 +1,50 @@
+<div class="p-20">
+    <div class="mb-14 font-semibold text-[#FB4E0B] text-4xl text-center ">
+        What sets our <span class="text-[#005071]">AI-powered iBot apart</span>
+    </div>
+
+    <div class="">
+    <!-- <div class="grid md:grid-cols-5 gap-10"> -->
+
+        <!-- <swiper
+  [slidesPerView]="3"
+  [spaceBetween]="20"
+  [navigation]="true"
+  class="mySwiper"
+>
+  <ng-template swiperSlide *ngFor="let item of cards">
+    <div class="custom-card">
+      <img [src]="item.image" alt="" />
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.description }}</p>
+    </div>
+  </ng-template>
+</swiper> -->
+<swiper-container
+  slides-per-view="5" 
+  navigation="true"
+  space-between="20"
+  loop="true">
+  <swiper-slide *ngFor="let tile of tiles">
+        <!-- <ng-container *ngFor="let tile of tiles"> -->
+            <!-- card -->
+            <div class="p-card h-[350px] shrink-0 p-[1.15px] rounded-3xl bg-gradient-to-b from-[#004F70] to-[#99B9C6]">
+
+                <div
+                    class=" bg-white h-full w-full p-5 rounded-3xl flex flex-col justify-between text-[#005071] shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)]">
+                    <div class="flex flex-col mb-5 ">
+                        <span class="mb-4">
+                            <!-- <span class="">{{tile.icon}}</span> -->
+                            <img [src]="tile.icon" alt="">
+                        </span>
+                        <span class="pl-[1px] mb-4 size-md font-bold">{{tile.heading}}</span>
+                        <span class="pl-[1px] font-medium size-sm">{{tile.content}}</span>
+                    </div>
+                    <div class="text-[#FB4E0B] underline pl-1">Explore</div>
+                </div>
+            </div>
+        <!-- </ng-container> -->
+         </swiper-slide>
+</swiper-container>
+    </div>
+</div>
